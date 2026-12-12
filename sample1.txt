@@ -1,0 +1,611 @@
+Skip to main content
+Oxford University
+Supplementary navigation
+Admissions
+News
+Research
+
+Search
+Main navigation
+
+Menu
+You are here:
+Home
+Admissions
+Graduate
+Courses
+MSc in Advanced Computer Science
+Graduate
+MSc in Advanced Computer Science
+Covering advanced topics such as machine learning, computer security, quantum information and formal verification, this taught course combines theory and practice with a strong mathematical foundation.
+
+Full time
+Open
+Upcoming application deadline for 2027-28 entry:
+12:00 midday UK time on Wednesday 6 January 2027
+Apply
+Expected length
+12 months
+Expected start date
+10 October 2027
+English language level
+Higher level required
+Application deadlines
+12:00 midday UK time
+Wednesday, 6 January, 2027
+Final application deadline for entry in 2027-28
+
+Oxford's Supercomputer
+
+
+Hide contents
+About the course
+Course structure
+Core components
+Option modules
+Course details
+Entry requirements
+Funding and costs
+College preference
+Before you apply
+Completing your application
+Contact details
+
+Show contents
+You are reading: Contact details
+About the course
+As in other branches of applied mathematics and engineering, improvements in the practice of computing necessitate a deep and broad engagement with the foundations of computer science.
+
+Recognising this, this full-time, twelve-month MSc has been designed to teach the mathematical principles of specification, design and efficient implementation of computing technologies.
+
+The MSc is designed to combine theory and practice. It teaches the advanced techniques and ideas that are being developed in application domains (such as machine learning, verification and computer security) and the rich and diverse theories that underpin them. These include models of computation and data, and mathematical analysis of programs and algorithms. The course also enables students to specialise in a specific area of computer science and graduate with a degree in one of those areas: the specific areas are Artificial Intelligence and Foundations of Computer Science.
+
+The course aims:
+
+to provide a challenging and supportive learning environment that encourages high quality students to reach their full potential, personally and academically
+to provide the foundation for a professional career in computing-based industries
+to enhance the skills of a professional who is already working in one of these industries
+to provide a foundation for research into the theory and computing
+to present knowledge, experience, reasoning methods and design and implementation techniques which are robust and forward-looking
+The Department of Computer Science is committed to the development and application of effective theory based on realistic practice. The MSc in Advanced Computer Science is heavily informed by the department’s consultation and collaboration with industry, and some of the modules were developed through consultation and collaboration with industry. The department believes that only by the interplay of theory and practice can you be trained properly in such a rapidly advancing subject. Practice alerts us to real contemporary problems - theory is a shield against professional obsolescence.
+
+Entrants to the course will come from either a computer science or mathematical background. You may be a recent graduate in computer science and will supplement your knowledge with the kind of sound mathematical basis which is not always found in undergraduate courses. If you are a graduate in mathematics you will apply your training in the context of a rigorous application of the fundamental techniques of computer science.
+
+You will develop knowledge and understanding of a formal disciplined approach to computer science, a range of relevant concepts, tools and techniques, the principles underpinning these techniques and the ability to apply them in novel situations. On subsequent employment, you will be able to select techniques most appropriate to your working environment, adapt and improve them as necessary, establish appropriate design standards for both hardware and software, train colleagues in the observance of sound practices, and keep abreast of research and development.
+
+Course structure
+This section provides an overview of the course structure, while details of the individual course components are provided below.
+
+The academic year is split into three terms of eight weeks but work on the MSc course continues throughout the year and is not restricted just to term time. During two terms of the course, you will choose from modules on various aspects of computer science. Most modules will last for one term and will be between 16 to 24 lectures. Students will take a minimum of 6 modules in total. In addition, all modules will have associated classes and some may also have practical sessions (labs) associated with them.
+
+In the third term (Trinity term) you will undertake a dissertation. Subject to meeting the relevant requirements (which may depend upon your module choices, dissertation subject and other academic factors), you may have the opportunity to transfer to a specialist stream of the course prior to completing your dissertation: either the MSc Advanced Computer Science (Artificial Intelligence) or the MSc Advanced Computer Science (Foundations of Computer Science).
+
+Core components
+You will complete a dissertation, in addition to completing option modules.
+
+
+Dissertation
+All students are required to submit a dissertation on a topic agreed with the department.
+
+
+Back to top
+Option modules
+You will undertake a minimum of 6 options from a range of topics.
+
+
+Typical options
+Examples of modules offered include:
+
+Advanced Security
+Automata, Logic and Games
+Categories, Proofs and Processes
+Computational Biology
+Computational Learning Theory
+Foundations of Self-Programming Agents
+Geometric Deep Learning
+Probabilistic Model Checking
+Quantum Processes and Computation
+Privacy and Computation
+Uncertainty in Deep Learning
+The options that are offered may vary from year to year as the course develops, and according to the interests of teaching staff. The above examples illustrate the kinds of topics that have been offered recently.
+
+
+Back to top
+Course details
+
+Course title and award
+Official course title
+MSc in Advanced Computer Science
+
+Award
+On successful completion of this course, your degree certificate will state:
+
+the name of your course;
+the qualification you have been awarded; and
+the name of the college of which you were a member.
+Course code
+TM_MF1
+
+
+Back to top
+
+Attendance
+The course is full-time and requires attendance in Oxford. Full-time students are subject to the University's residency requirements.
+
+A typical week for a student taking three courses in each of the first two terms may be as follows:
+
+Lectures - eight hours
+Tutorial classes - three hours
+Practicals - four hours
+Self-directed study, including preparatory reading, problem sheets, revision of material - 20 hours
+Total - 35 hours
+
+The split of work may differ depending on whether a course has practicals associated with it. This should be taken as a guide only.
+
+
+Back to top
+
+Resources to support your study
+As a graduate student, you will have access to the University's wide range of resources including libraries, museums, galleries, digital resources and IT services.
+
+The Bodleian Libraries is the largest library system in the UK. It includes the main Bodleian Library and libraries across Oxford, including major research libraries and faculty, department and institute libraries. Together, the Libraries hold more than 13 million printed items, provide access to e-journals, and contain outstanding special collections including rare books and manuscripts, classical papyri, maps, music, art and printed ephemera.
+
+The University's IT Services is available to all students to support with core university IT systems and tools, as well as many other services and facilities. IT Services also offers a range of IT learning courses for students to support with learning and research, as well as guidance on what technology to bring with you as a new student at Oxford.
+
+The Department of Computer Science's teaching network comprises over 80 PCs located in the Department of Computer Science and the Practicals Laboratory of the Thom Building, the main building of the Department of Engineering Science. The machines in the Thom Building are mostly used for undergraduate practical sessions, though you may occasionally have a practical session scheduled here.
+
+Additionally, there is a server-based remote access service available, such as through a personal laptop at home or through networked computers in college computer rooms.
+
+Linux is used throughout the teaching network.
+
+The Department of Computer Science Library contains books, monographic series, journals, technical reports and past theses covering the main research interests of the department. It is principally for use by graduate students and staff. You will also be able to access other relevant libraries elsewhere in the University such as the Radcliffe Science Library, the Whitehead Library (at the Mathematical Institute for numerical analysts and formal mathematicians), and the Engineering Science Library (especially for those interested in robotics and machine vision).
+
+The Department of Computer Science houses lecture theatres and seminar rooms in which most of the University lectures in Computer Science take place.
+
+There are department kitchens on each floor and a central common room where you can meet informally. There is also an active social committee organising events for students.
+
+
+Back to top
+
+Supervision
+You will be assigned an initial supervisor on arrival in Oxford whose role is to act as an academic advisor during the first two terms of the course. In the third term, a thesis supervisor will be agreed on.
+
+The allocation of thesis supervision for the course is the responsibility of the Department of Computer Science and it is not always possible to accommodate the preferences of incoming graduate students to work with a particular member of staff. Under some circumstances it may be appropriate for a student's thesis work to be supervised by a faculty member outside the department of Computer Science.
+
+
+Back to top
+
+Assessment
+For the taught modules, the mode of assessment shall be either written assignment or written examination, dependent on the module you are taking.
+
+A dissertation, completed independently under the guidance of an expert supervisor, on a topic of your choice and approved by the supervisor and MSc Course Director will be submitted by the end of the third term (Trinity Term).
+
+
+Back to top
+
+Graduate destinations
+Many past students have progressed to PhD-level studies at leading universities; other have pursued careers in industry.
+
+
+Back to top
+
+Information about the department offering this course
+This course is offered by the Department of Computer Science.
+
+Course page on the department's website
+Funding information from the department
+Academic and research staff
+Departmental research
+Mathematical, Physical and Life Sciences
+Contact details
+
+Back to top
+
+Number of places and applications
+The number of places and average number of applicants for this course are shown below. For a breakdown of admission statistics by department, please refer to our published graduate admissions statistics.
+
+Places in 2027-28	c. 65
+Applications/year*	1,017
+*Three-year average (applications for entry in 2024-25 to 2026-27)
+
+This course was previously known as the MSc in Computer Science
+
+
+Back to top
+
+Changes to this course
+The University will seek to deliver this course in accordance with the description set out in this course page. However, there may be situations in which it is desirable or necessary for the University to make changes in course provision, either before or after registration.
+
+Where possible your academic supervisor will not change for the duration of your course. However, it may be necessary to assign a new academic supervisor during the course of study or before registration for reasons which might include illness, sabbatical leave, parental leave or change in employment.
+
+Further information on the circumstances when changes might be needed, the University’s policy if it has to make changes, and your rights, is in the student contract and on the changes to courses page.
+
+
+Back to top
+Entry requirements
+For entry in 2027-28
+
+
+Proven and potential academic excellence
+The requirements described below are specific to this course and apply only in the year of entry that is shown. You can use our guidance to help you evaluate whether your application is likely to be competitive.
+
+Some contextual data provided through the application form may be considered during the assessment and selection process to better understand the context of your achievements.
+
+Please be aware that any studentships or funded projects that are related to this course may have different or additional requirements and you should read any studentship information carefully before applying.
+
+Degree-level qualifications
+As a minimum, applicants should hold or be predicted to achieve the following UK qualifications or their equivalent:
+
+a first-class undergraduate degree with honours in computer science or mathematics
+For applicants with a bachelor's degree from the USA, the minimum overall GPA that is normally required to meet the undergraduate-level requirement is 3.7 out of 4.0.
+
+If your degree is not from the UK, we recommend that you visit our International Qualifications page for guidance on the qualifications and grades that would usually be considered to meet the University’s minimum entry requirements.
+
+GRE General Test scores
+No Graduate Record Examination (GRE) or GMAT scores are sought.
+
+Other qualifications, evidence of excellence and relevant experience
+It is vital that you possess the necessary background to cope with mathematical notation and basic skills in computer programming. Applicants should have carried out some programming projects either in employment or study, potentially including self-directed study. There are no specific programming languages that are prioritised but it is important that you have engaged with the task of coding and implementing algorithms.
+You are not required to submit publications with your application, but if you do have publications please give details.
+English language proficiency
+This course requires proficiency in English at the University's higher level. If your first language is not English, you may need to provide evidence that you meet this requirement. The minimum scores required to meet the University's higher level are detailed in the table below.
+
+Minimum scores required to meet the University's higher level requirement
+Test	Minimum overall score	Minimum score per component
+IELTS Academic (Institution code: 0713) 	7.5	7.0
+TOEFL iBT*
+including the 'Home Edition'
+(Institution code: 0490)	110	Listening: 22
+Reading: 24
+Speaking: 25
+Writing: 24
+C1 Advanced†	191	185
+C2 Proficiency‡	191	185
+Oxford Test of English Advanced	165	155
+*Changes to the TOEFL iBT test are being introduced on 21 January 2026. The University will not accept TOEFL tests taken from that date to meet the English language condition until a review of the revised test has been completed. Our Application Guide provides full details of the tests we accept.
+
+†Previously known as the Cambridge Certificate of Advanced English or Cambridge English: Advanced (CAE)
+‡Previously known as the Cambridge Certificate of Proficiency in English or Cambridge English: Proficiency (CPE)
+
+Your test must have been taken no more than two years before the start date of your course. Our Application Guide provides further information about the English language test requirement.
+
+Declaring extenuating circumstances
+If your ability to meet the entry requirements has been affected by the COVID-19 pandemic (eg you were awarded an unclassified/ungraded degree) or any other exceptional personal circumstance (eg other illness or bereavement), please refer to the guidance on extenuating circumstances in the Application Guide for information about how to declare this so that your application can be considered appropriately.
+
+
+Back to top
+
+References
+You will need to register three referees who can give an informed view of your academic ability and suitability for the course. The Completing your application section of this page provides details of the types of reference that are required in support of your application for this course and how these will be assessed.
+
+
+Back to top
+
+Supporting documents
+You will be required to supply supporting documents with your application. The Completing your application section of this page provides details of the supporting documents that are required as part of your application for this course and how these will be assessed.
+
+
+Back to top
+
+Performance at interview
+Interviews may be held as part of the admissions process and take place throughout the year.
+
+Candidates will be shortlisted based on academic ability and fit with the course. The interview will generally be conducted online by a member of the admissions committee. Interviews tend to last around 25 minutes and you can expect to be asked some technical questions. There will be the opportunity for you to ask your own questions (these questions are not taken into account when assessing interview performance).
+
+
+Back to top
+
+Offer conditions for successful applications
+If you receive an offer of a place at Oxford, your offer will outline any conditions that you need to satisfy and any actions you need to take, together with any associated deadlines. These may include academic conditions, such as achieving a specific final grade in your current degree course. These conditions will usually depend on your individual academic circumstances and may vary between applicants. Our 'After you apply' pages provide more information about offers and conditions.
+
+In addition to any academic conditions which are set, you will also be required to meet the following requirements:
+
+Financial Declaration
+If you are offered a place, you will be required to complete a Financial Declaration in order to meet your financial condition of admission.
+
+Disclosure of criminal convictions
+In accordance with the University’s obligations towards students and staff, we will ask you to declare any relevant, unspent criminal convictions before you can take up a place at Oxford.
+
+
+Back to top
+
+Other factors governing whether places can be offered
+The following factors will also govern whether candidates can be offered places:
+
+the ability of the University to provide the appropriate supervision for your studies, as outlined under 'Supervision' in the Course details section of this page;
+the ability of the University to provide appropriate support for your studies (eg through the provision of facilities, resources, teaching and/or research opportunities); and
+minimum and maximum limits to the numbers of students who may be admitted to the University's taught and research programmes.
+
+Back to top
+Funding and costs
+
+Funding
+For entry in the 2027-28 academic year, the collegiate University expects to offer over 1,200 full or partial graduate scholarships across a wide range of graduate courses.
+
+If you apply by this course's January deadline and receive a course offer, your application will then be considered for Oxford scholarships. For the majority of Oxford scholarships, your application will automatically be assessed against the eligibility criteria, without needing to make a separate application. There are further Oxford scholarships available which have additional eligibility criteria and where you are required to submit a separate application. Most scholarships are awarded on the basis of academic merit and/or potential.
+
+To ensure that you are considered for Oxford scholarships that require a separate application, for which you may be eligible, use our fees, funding and scholarship search tool to identify these opportunities and find out how to apply. Alongside Oxford scholarships, you should also consider other opportunities for which you may be eligible including a range of external funding, loan schemes for postgraduate study and any other scholarships which may also still be available after the January deadline as listed on our fees, funding and scholarship search tool.
+
+Details of college-specific funding opportunities can also be found on many individual college websites. To access this information, first select a college from the list of colleges that accept students for this course. Next, navigate to the Contact details section of the college page, where a direct link to the college's funding information will usually be provided.
+
+For the majority of college scholarships, it doesn’t matter which college, if any, you state a preference for in your application. If another college is able to offer you a scholarship, your application can be moved to that college if you accept the scholarship. Some college scholarships may require you to state a preference for that college when you apply, so check the eligibility requirements carefully.
+
+
+Back to top
+
+Annual course fees
+Fees for the 2027-28 academic year at the University of Oxford
+The fees for this course are charged on an annual basis.
+
+Fee status
+Annual Course fees
+Home	£20,100
+Overseas	£46,350
+What do course fees cover?
+Course fees cover your teaching as well as other academic services and facilities provided to support your studies. Unless specified in the additional course costs section below, course fees do not cover your accommodation, residential costs or other living costs. They also don’t cover any additional costs and charges that are outlined in the additional costs information below.
+
+How long do I need to pay course fees?
+Course fees are payable each year, for the duration of your fee liability (your fee liability is the length of time for which you are required to pay course fees). For courses lasting longer than one year fees will usually increase annually, as explained in the University’s Terms and Conditions.
+
+Where can I find more information about fees?
+Our fees and other charges pages provide further information, including details about:
+
+course fees and fee liability;
+how your fee status is determined; and
+changes to fees and other charges.
+Information about how much fees and other costs will usually increase each academic year is set out in the University's Terms and Conditions.
+
+
+Back to top
+
+Additional course costs
+There are no compulsory elements of this course that entail additional costs beyond fees and living costs.  However, as part of your course requirements, you may need to choose a dissertation, a project or a thesis topic. Please note that, depending on your choice of topic and the research required to complete it, you may incur additional expenses, such as travel expenses, research expenses, and field trips. You will need to meet these additional costs, although you may be able to apply for small grants from your department to help you cover some of these expenses.
+
+
+Back to top
+
+Living costs
+In addition to your course fees and any additional course-specific costs, you will need to ensure that you have adequate funds to support your living costs for the duration of your course.
+
+Living costs for full-time study
+For the 2027-28 academic year, the range of likely living costs for a single, full-time student is between £1,475 and £2,175 for each month spent in Oxford. We provide the cost per month so you can multiply up by the number of months you expect to live in Oxford. Depending on your circumstances, you may also need to budget for the costs of a student visa and immigration health surcharge and/or living costs for family members or other dependants that you plan to bring with you to Oxford (if dependant visa eligibility criteria are met).
+
+Further information about living costs
+The current economic climate and periods of high national inflation in recent years make it harder to estimate potential changes to the cost of living over the next few years. For study in Oxford beyond the 2027-28 academic year, it is suggested that you budget for potential increases in living expenses of around 3% each year – although this rate may vary depending on the national economic situation.
+
+A breakdown of likely living costs for one month during the 2027-28 academic year are shown below. These costs are based on a single, full-time graduate student, with no dependants, living in Oxford.
+
+Likely living costs for one month in Oxford during the 2027-28 academic year
+Expense	Lower range	Upper range
+Food	£325	£560
+Accommodation	£880	£1,025
+Personal items	£165	£320
+Social activities	£50	£135
+Study costs	£35	£95
+Other	£20	£40
+Total	£1,475	£2,175
+For information about how these figures have been calculated as well as tables showing the likely living costs for nine and twelve months, please refer to the living costs page of our website.
+
+
+Back to top
+College preference
+
+Your college preference
+Students enrolled on this course will belong to both a department/faculty and a college. Please note that ‘college’ and ‘colleges’ refers to all 43 of the University’s colleges, including those designated as societies and permanent private halls (PPHs).
+
+If you apply for a place on this course you will have the option to express a preference for one of the colleges listed below, or you can ask us to find a college for you. Before deciding, we suggest that you read our brief introduction to the college system at Oxford and our advice about expressing a college preference.
+
+If you are a current Oxford student and you would like to remain at your current Oxford college, you should check whether it is listed below. If it is, you should indicate this preference when you apply. If not, you should contact your college office to ask whether they would be willing to make an exception. Further information about staying at your current college can be found in our Application Guide.
+
+
+Back to top
+
+Colleges accepting applications for this course
+The following colleges accept students on this course:
+
+Balliol College
+Christ Church
+Exeter College
+Green Templeton College
+Hertford College
+Jesus College
+Keble College
+Kellogg College
+Linacre College
+Magdalen College
+Mansfield College
+Merton College
+New College
+Oriel College
+Pembroke College
+Reuben College
+Somerville College
+St Anne's College
+St Catherine's College
+St Cross College
+St Edmund Hall
+St Hilda's College
+St Hugh's College
+St John's College
+Trinity College
+University College
+Wadham College
+Wolfson College
+Worcester College
+Wycliffe Hall
+
+Back to top
+Before you apply
+
+Getting started
+Our guide to getting started provides general advice on how to prepare for and start your application, including advice to help you evaluate whether your application is likely to be competitive.
+
+If it is important for you to have your application considered under a particular deadline – eg under the January deadline in order to be considered for Oxford scholarships – we recommend that you aim to complete and submit your application at least two weeks in advance. Check the deadlines on this page and the information about deadlines and when to apply in our Application Guide.
+
+
+Back to top
+
+Application fee waivers
+An application fee of £75 is payable for each application to this course. Application fee waivers are available for the following applicants who meet the eligibility criteria:
+
+applicants from low-income countries;
+refugees and displaced persons;
+UK applicants from low-income backgrounds; and
+applicants who applied for UNIQplus and met the eligibility criteria.
+You are encouraged to check whether you're eligible for an application fee waiver before you apply.
+
+
+
+
+Back to top
+
+Do I need to contact anyone before I apply?
+You do not need to contact the department before you apply but you are encouraged to visit the relevant departmental webpages to read any further information about your chosen course.
+
+General enquiries should be made to the department's Graduate Admissions Administrator via the contact details provided on this page.
+
+
+Back to top
+
+How to start or continue an application
+You can start or return to an application using the Apply button on this page. As you complete the form, please refer to the requirements in the Completing your application section and consult our Application Guide for advice.
+
+
+Back to top
+Completing your application
+
+Instructions for completing the application form
+You should refer to the information below when completing the application form, paying attention to the specific requirements for the supporting documents and our guidance on using Artificial Intelligence (AI) in preparing and completing your application.
+
+If any document does not meet the specification, including the stipulated word count, your application may be considered incomplete and not assessed by the academic department. Expand each section to show further details.
+
+
+Back to top
+
+Referees (three overall, academic preferred)
+Whilst you must register three referees, the department may start the assessment of your application if two of the three references are submitted by the course deadline and your application is otherwise complete. Please note that you may still be required to ensure your third referee supplies a reference for consideration.
+
+Academic references are preferred though you may submit professional references if these are relevant to the course.
+
+Your references will support intellectual ability, academic achievement, motivation, and the ability to work in a group.
+
+
+Back to top
+
+Official transcript(s)
+Your transcripts should give detailed information of the individual grades received in your university-level qualifications to date. You should only upload official documents issued by your institution and any transcript not in English should be accompanied by a certified translation.
+
+More information about the transcript requirement is available in the Application Guide.
+
+
+Back to top
+
+CV/résumé
+A CV/résumé is compulsory for this course. Most applicants choose to submit a document of one to two pages highlighting their academic achievements and any relevant professional experience.
+
+
+Back to top
+
+Statement of purpose (a maximum of 1,000 words)
+Your statement of purpose should be written in English and provide a more detailed explanation of your relevant experience and education, scientific interests, and motivation for applying to this course.
+
+If possible, please ensure that the word count is clearly displayed on the document.
+
+This will be assessed for:
+
+evidence of understanding of the proposed area of study, as well as depth of knowledge and experience in the area
+the ability to present a reasoned case in English
+commitment to the subject, beyond the requirements of the degree course
+capacity for sustained and intense work
+reasoning ability
+ability to absorb new ideas, often presented abstractly, at a rapid pace
+
+Back to top
+
+After you've submitted your application
+Your application (including the supporting documents outlined above) will be assessed against the entry requirements detailed on this course page. Whether or not you have secured funding will not be taken into consideration when your application is assessed. You can find out more about our shortlisting and selection process in our detailed guide to what happens next.
+
+Find out how to manage your application after submission, using our Applicant Self-Service tool.
+
+
+Back to top
+Contact details
+
+Course-related enquiries
+Advice about contacting the department can be found in the Before you apply section of this page.
+
+Email: graduate.admissions@cs.ox.ac.uk
+
+Tel: +44 (0)1865 273878
+
+
+Back to top
+
+Application process enquiries
+Help and guidance on your application is available from our comprehensive Application Guide.
+
+
+Back to top
+Was this page helpful?
+
+Yes, it was
+
+No, it wasn't
+
+Information about
+Oxford University
+Strategic plan
+Oxford's research
+Course fees and funding
+Libraries
+Museums and collections
+Open days
+Oxford glossary
+Equality policy
+Freedom of speech statement
+Statement on modern slavery
+Data protection / UK GDPR
+Sport
+Conferences at Oxford
+Information for
+Prospective undergraduates
+Undergraduate applicant privacy policy
+Undergraduate outreach privacy policy
+Prospective graduate students
+Postgraduate applicant privacy policy
+Prospective Lifelong Learning students
+Prospective online/distance learning students
+Current Oxford students
+Current Oxford staff
+Visitors/Tourists
+Media
+Alumni
+Teachers
+Businesses/Partnerships
+Quick links
+OxIntranet
+Any questions?
+Jobs and vacancies
+Term dates
+Map
+Access Guide
+Nexus365 email
+Giving to Oxford
+Contact us
+Legal
+Website privacy policy
+Accessibility statement
+Cookie settings
+Connect with us
+YouTube
+X
+Facebook
+TikTok
+LinkedIn
+Weibo
+Instagram
+Medium
+The Conversation
+Bluesky
+© 2026 University of Oxford
+
