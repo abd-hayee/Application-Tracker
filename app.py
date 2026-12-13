@@ -1,7 +1,14 @@
+import os
 import sqlite3
-from flask import Flask, render_template, g
+
+from flask import Flask, render_template, g, request, redirect
+from werkzeug.security import generate_password_hash, check_password_hash
+
 
 app = Flask(__name__)
+
+app.secret_key = os.environ.get("SECRET_KEY")
+
 
 DATABASE = 'tracker.db'
 
@@ -25,3 +32,37 @@ def close_connection(exception):
 @app.route("/")
 def index():
     return render_template("index.html")
+
+
+@app.route("/register", methods=["GET", "POST"])
+def register():
+    if request.method == "POST":
+        username = request.form.get("username")
+        password = request.form.get("password")
+        confirm_password = request.form.get("confirm_password")
+
+        if not username:
+            return render_template("register.html", error="Username not entered")
+
+        if not password:
+            return render_template("register.html", error="Password not entered")
+
+        if not confirm_password:
+            return render_template("register.html", error="Confirm password not entered")
+
+        if password != confirm_password:
+            return render_template("register.html", error="Passwords do not match")
+
+        db = get_db()
+
+        hashed_password = generate_password_hash(password)
+
+        try:
+            db.execute("INSERT INTO users (username, password_hash) VALUES (?, ?)", (username, hashed_password))
+            db.commit()
+        except sqlite3.IntegrityError:
+            return render_template("register.html", error="Username already taken")
+
+        return redirect("/login")
+    else:
+        return render_template("register.html")
