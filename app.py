@@ -1,7 +1,7 @@
 import os
 import sqlite3
 
-from flask import Flask, render_template, g, request, redirect
+from flask import Flask, render_template, g, request, redirect, session
 from werkzeug.security import generate_password_hash, check_password_hash
 
 
@@ -58,7 +58,8 @@ def register():
         hashed_password = generate_password_hash(password)
 
         try:
-            db.execute("INSERT INTO users (username, password_hash) VALUES (?, ?)", (username, hashed_password))
+            db.execute("INSERT INTO users (username, password_hash) VALUES (?, ?)",
+                       (username, hashed_password))
             db.commit()
         except sqlite3.IntegrityError:
             return render_template("register.html", error="Username already taken")
@@ -66,3 +67,40 @@ def register():
         return redirect("/login")
     else:
         return render_template("register.html")
+
+
+@app.route("/login", methods=["GET", "POST"])
+def login():
+
+    session.clear()
+
+    if request.method == "POST":
+
+        username = request.form.get("username")
+        password = request.form.get("password")
+
+        if not username:
+            return render_template("login.html", error="Username not entered")
+
+        elif not password:
+            return render_template("login.html", error="Password not entered")
+
+        db = get_db()
+
+        rows = db.execute(
+            "SELECT * FROM users WHERE username = ?", (username,)
+        )
+
+        row = rows.fetchone()
+
+        if row is None or not check_password_hash(
+            row["password_hash"], password
+        ):
+            return render_template("login.html", error="Invalid username or password entered")
+
+        session["user_id"] = row["id"]
+
+        return redirect("/")
+
+    else:
+        return render_template("login.html")
