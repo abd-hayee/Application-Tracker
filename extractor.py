@@ -44,6 +44,7 @@ def extract_opportunity(text):
         config={
             "response_mime_type": "application/json",
             "response_json_schema": Opportunity.model_json_schema(),
+            "thinking_config": {"thinking_level": "low"},
         },
     )
 
