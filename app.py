@@ -1,7 +1,8 @@
 import os
 import sqlite3
 
-from flask import Flask, render_template, g, request, redirect, session
+from functools import wraps
+from flask import Flask, render_template, g, request, redirect, session, url_for
 from werkzeug.security import generate_password_hash, check_password_hash
 
 
@@ -29,7 +30,18 @@ def close_connection(exception):
         db.close()
 
 
+def login_required(f):
+    @wraps(f)
+    def decorated_function(*args, **kwargs):
+        if session.get("user_id") is None:
+            return redirect("/login")
+
+        return f(*args, **kwargs)
+    return decorated_function
+
+
 @app.route("/")
+@login_required
 def index():
     return render_template("index.html")
 
@@ -112,3 +124,7 @@ def logout():
     session.clear()
 
     return redirect("/")
+
+
+
+
