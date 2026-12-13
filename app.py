@@ -4,6 +4,7 @@ import sqlite3
 from functools import wraps
 from flask import Flask, render_template, g, request, redirect, session, url_for
 from werkzeug.security import generate_password_hash, check_password_hash
+from extractor import extract_opportunity
 
 
 app = Flask(__name__)
@@ -126,5 +127,38 @@ def logout():
     return redirect("/")
 
 
+@app.route("/add", methods=["GET", "POST"])
+@login_required
+def add():
+    if request.method == "POST":
+        page_text = request.form.get("page_text")
 
+        if not page_text:
+            return render_template("add.html", error="Text not entered")
 
+        try:
+            result = extract_opportunity(page_text)
+        except Exception as e:
+            print(e)
+            return render_template("add.html", error="Couldn't read that page. Please try again.")
+
+        db = get_db()
+
+        name = result.name
+        deadline = result.deadline
+        deadline_time_zone = result.deadline_time_zone
+
+        cursor = db.execute("INSERT INTO opportunities (user_id, name, deadline, deadline_time_zone, application_text) VALUES (?, ?, ?, ?, ?)",
+                            (session["user_id"], name, deadline, deadline_time_zone, page_text))
+
+        opportunity_id = cursor.lastrowid
+
+        for todo in result.todos:
+            db.execute("INSERT INTO todos (opportunity_id, name, own_deadline, deadline_time_zone) VALUES (?, ?, ?, ?)",
+                       (opportunity_id, todo.name, todo.own_deadline, todo.deadline_time_zone))
+
+        db.commit()
+
+        return redirect("/")
+    else:
+        return render_template("add.html")

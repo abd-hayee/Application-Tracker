@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Add opportunity
+{% endblock %}
+
+{% block main %}
+
+    <h1 class="text-center py-4">
+        Add opportunity
+    </h1>
+
+
+    <p class="text-center text-muted py-4">
+        Expand all sections on the page, then copy everything (Ctrl+A)
+    </p>
+
+
+
+
+    <form action="/add" method="post" class="text-center">
+        <div class="mb-3">
+            <textarea autocomplete="off" autofocus required class="form-control" rows="15" name="page_text" placeholder="Paste the full page text here"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Extract to-dos</button>
+    </form>
+{% endblock %}
