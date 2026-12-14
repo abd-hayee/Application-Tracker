@@ -215,7 +215,7 @@ def view_opportunity(opportunity_id):
     if total == 0:
         percentage = 0
     else:
-        percentage = round(done_count / total * 100)
+        percentage = round((done_count / total) * 100)
 
     return render_template("opportunity.html",
                            opportunity=opportunity,
@@ -286,5 +286,18 @@ def delete_opportunity(opportunity_id):
     return redirect("/")
 
 
+@app.route("/opportunity/<int:opportunity_id>/source", methods=["GET"])
+@login_required
+def view_original_text(opportunity_id):
+    db = get_db()
 
+    application = db.execute("SELECT name, application_text FROM opportunities WHERE id = ? AND user_id = ?",
+                            (opportunity_id, session["user_id"],)).fetchone()
 
+    if application is None:
+        abort(404)
+
+    return render_template("source.html",
+                           opportunity_id=opportunity_id,
+                           name=application["name"],
+                           text=application["application_text"])

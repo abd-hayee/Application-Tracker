@@ -20,6 +20,8 @@
         <p>{{ label }}</p>
     {% endif %}
 
+    <a href="/opportunity/{{ opportunity["id"] }}/source">View original pasted text</a>
+
 
     <p>
         {{ done_count }} of {{ total }} done
@@ -73,5 +75,4 @@
     <form class="mt-4" action="/opportunity/{{ opportunity["id"] }}/delete" method="post" onsubmit="return confirm('Delete this opportunity and all its to-dos?')">
         <button type="submit" class="btn btn-sm btn-outline-danger">✕ Delete opportunity</button>
     </form>
-
 {% endblock %}

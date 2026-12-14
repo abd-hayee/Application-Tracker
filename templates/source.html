@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    {{ name }}
+{% endblock %}
+
+{% block main %}
+    <h1>{{ name }}</h1>
+
+    <a href="/opportunity/{{ opportunity_id }}">Back to checklist</a>
+
+
+    <pre style="white-space: pre-wrap">{{ text }}</pre>
+{% endblock %}
