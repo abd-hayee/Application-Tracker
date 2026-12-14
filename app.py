@@ -5,6 +5,7 @@ from functools import wraps
 from flask import Flask, render_template, g, request, redirect, session, url_for, abort
 from werkzeug.security import generate_password_hash, check_password_hash
 from extractor import extract_opportunity
+from helpers import days_left
 
 
 app = Flask(__name__)
@@ -13,6 +14,9 @@ app.secret_key = os.environ.get("SECRET_KEY")
 
 
 DATABASE = 'tracker.db'
+
+
+app.jinja_env.globals["days_left"] = days_left
 
 
 def get_db():
