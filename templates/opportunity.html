@@ -14,6 +14,14 @@
     {% endif %}
     </p>
 
+    <p>
+        {{ done_count }} of {{ total }} done
+    </p>
+
+    <div class="progress mb-3" role="progressbar" aria-label="Progress" aria-valuenow="{{ percentage }}" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-bar{% if percentage == 100 %} bg-success{% endif %}" style="width: {{ percentage }}%">{{ percentage }}%</div>
+    </div>
+
     <ul class="list-group">
         {% for todo in todos %}
             <li class="list-group-item d-flex justify-content-between align-items-center">
@@ -37,6 +45,6 @@
             </li>
         {% endfor %}
     </ul>
-    
+
 {% endblock %}
 
