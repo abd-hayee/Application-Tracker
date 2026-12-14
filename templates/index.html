@@ -8,6 +8,7 @@
                 <th scope="col">Opportunity</th>
                 <th scope="col">Deadline</th>
                 <th scope="col">Days left</th>
+                <th scope="col">Progress</th>
             </tr>
         </thead>
         <tbody>
@@ -22,10 +23,11 @@
                     {% endif %}
                     </td>
                     <td>{{ deadline_label(opportunity["deadline"], opportunity["deadline_time_zone"]) }}</td>
+                    <td>{{ opportunity["done_count"] }} of {{ opportunity["total"] }}</td>
                 </tr>
             {% else %}
                 <tr>
-                    <td colspan="3">No applications yet. <a href="/add">Add opportunities/applications here</a></td>
+                    <td colspan="5">No applications yet. <a href="/add">Add opportunities/applications here</a></td>
                 </tr>
             {% endfor %}
         </tbody>

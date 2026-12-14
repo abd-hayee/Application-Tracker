@@ -75,8 +75,14 @@ def get_owned_opportunity(opportunity_id):
 def index():
     db = get_db()
 
-    opportunities = db.execute("SELECT id, name, deadline, deadline_time_zone FROM opportunities WHERE user_id = ? ORDER BY deadline NULLS LAST",
-                               (session["user_id"],)).fetchall()
+    opportunities = db.execute("""
+        SELECT opportunities.id, opportunities.name, opportunities.deadline, opportunities.deadline_time_zone, COUNT(todos.id) AS total, COALESCE(SUM(todos.done), 0) AS done_count
+        FROM opportunities
+        LEFT JOIN todos ON todos.opportunity_id = opportunities.id
+        WHERE opportunities.user_id = ?
+        GROUP BY opportunities.id
+        ORDER BY opportunities.deadline NULLS LAST""",
+        (session["user_id"],)).fetchall()
 
     return render_template("index.html", opportunities=opportunities)
 
