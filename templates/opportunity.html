@@ -16,11 +16,27 @@
 
     <ul class="list-group">
         {% for todo in todos %}
-            <li class="list-group-item">{{ todo["name"] }}
-                {% if todo["own_deadline"] %}
-                    {{ todo["own_deadline"] }} ({{ todo["deadline_time_zone"] }})
-                {% endif %}
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    {% if todo["done"] %}
+                        <span class="text-decoration-line-through text-muted">{{ todo["name"] }}</span>
+                    {% else %}
+                        {{ todo["name"] }}
+                    {% endif %}
+                    {% if todo["own_deadline"] %}
+                        {{ todo["own_deadline"] }} ({{ todo["deadline_time_zone"] }})
+                    {% endif %}
+                </div>
+                <form action="/todo/{{ todo["id"] }}/toggle" method="post">
+                    {% if todo["done"] %}
+                        <button type="submit" class="btn btn-sm btn-success">✓ Done</button>
+                    {% else %}
+                        <button type="submit" class="btn btn-sm btn-outline-secondary">Mark done</button>
+                    {% endif %}
+                </form>
             </li>
         {% endfor %}
     </ul>
+    
 {% endblock %}
+

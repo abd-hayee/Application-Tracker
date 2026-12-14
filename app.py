@@ -179,8 +179,27 @@ def view_opportunity(opportunity_id):
 
     if opportunity is None:
         abort(404)
-        
+
     todos = db.execute("SELECT id, name, own_deadline, deadline_time_zone, done FROM todos WHERE opportunity_id = ?",
                        (opportunity_id,)).fetchall()
 
     return render_template("opportunity.html", opportunity=opportunity, todos=todos)
+
+
+
+@app.route("/todo/<int:todo_id>/toggle", methods=["POST"])
+@login_required
+def toggle_todo(todo_id):
+    db = get_db()
+
+    todo = db.execute("SELECT todos.opportunity_id FROM todos JOIN opportunities ON todos.opportunity_id = opportunities.id WHERE todos.id = ? AND opportunities.user_id = ?",
+               (todo_id, session["user_id"])).fetchone()
+
+    if todo is None:
+        abort(404)
+
+    db.execute("UPDATE todos SET done = 1 - done WHERE id = ?", (todo_id,))
+
+    db.commit()
+
+    return redirect(f"/opportunity/{todo['opportunity_id']}")
