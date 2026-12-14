@@ -18,10 +18,11 @@
 
 
 
-    <form action="/add" method="post" class="text-center">
+    <form action="/add" method="post" class="text-center" onsubmit="this.querySelector('button').disabled = true; this.querySelector('button').textContent = 'Extracting… this can take up to a minute'; this.querySelector('.spinner-border').classList.remove('d-none')">
         <div class="mb-3">
             <textarea autocomplete="off" autofocus required class="form-control" rows="15" name="page_text" placeholder="Paste the full page text here"></textarea>
         </div>
         <button class="btn btn-primary" type="submit">Extract to-dos</button>
+        <span class="spinner-border spinner-border-sm d-none ms-2" role="status"></span>
     </form>
 {% endblock %}
