@@ -270,3 +270,21 @@ def add_todo(opportunity_id):
     db.commit()
 
     return redirect(f"/opportunity/{opportunity_id}")
+
+
+@app.route("/opportunity/<int:opportunity_id>/delete", methods=["POST"])
+@login_required
+def delete_opportunity(opportunity_id):
+    db = get_db()
+
+    get_owned_opportunity(opportunity_id)
+
+    db.execute("DELETE FROM opportunities WHERE id = ?", (opportunity_id,))
+
+    db.commit()
+
+    return redirect("/")
+
+
+
+
