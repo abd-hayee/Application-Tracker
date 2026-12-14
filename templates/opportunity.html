@@ -14,21 +14,12 @@
     {% endif %}
     </p>
 
-    {% set days = days_left(opportunity["deadline"], opportunity["deadline_time_zone"]) %}
 
-    {% if days is not none %}
-        <p>
-            {% if days == 1 %}
-                {{ days }} day left
-            {% elif days > 0 %}
-                {{ days }} days left
-            {% elif days == 0 %}
-                Due today
-            {% else %}
-                Deadline passed
-            {% endif %}
-        </p>
+    {% set label = deadline_label(opportunity["deadline"], opportunity["deadline_time_zone"]) %}
+    {% if label %}
+        <p>{{ label }}</p>
     {% endif %}
+
 
     <p>
         {{ done_count }} of {{ total }} done

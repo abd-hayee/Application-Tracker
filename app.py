@@ -5,7 +5,7 @@ from functools import wraps
 from flask import Flask, render_template, g, request, redirect, session, url_for, abort
 from werkzeug.security import generate_password_hash, check_password_hash
 from extractor import extract_opportunity
-from helpers import days_left
+from helpers import days_left, deadline_label
 
 
 app = Flask(__name__)
@@ -17,6 +17,7 @@ DATABASE = 'tracker.db'
 
 
 app.jinja_env.globals["days_left"] = days_left
+app.jinja_env.globals["deadline_label"] = deadline_label
 
 
 def get_db():

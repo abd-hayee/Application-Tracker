@@ -23,3 +23,20 @@ def days_left(deadline, time_zone):
     now = datetime.now(zone)
 
     return (due - now).days
+
+
+def deadline_label(deadline, time_zone):
+    days = days_left(deadline, time_zone)
+
+    if days is None:
+        return ""
+
+    if days is not None:
+        if days == 1:
+            return "1 day left"
+        elif days > 0:
+            return f"{days} days left"
+        elif days == 0:
+            return "Due today"
+        else:
+            return "Deadline passed"

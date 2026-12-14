@@ -7,6 +7,7 @@
                 <th scope="col">#</th>
                 <th scope="col">Opportunity</th>
                 <th scope="col">Deadline</th>
+                <th scope="col">Days left</th>
             </tr>
         </thead>
         <tbody>
@@ -20,6 +21,7 @@
                         No deadline
                     {% endif %}
                     </td>
+                    <td>{{ deadline_label(opportunity["deadline"], opportunity["deadline_time_zone"]) }}</td>
                 </tr>
             {% else %}
                 <tr>
