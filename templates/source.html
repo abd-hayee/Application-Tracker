@@ -7,8 +7,10 @@
 {% block main %}
     <h1>{{ name }}</h1>
 
+    <p>
     <a href="/opportunity/{{ opportunity_id }}">Back to checklist</a>
+    </p>
 
 
-    <pre style="white-space: pre-wrap">{{ text }}</pre>
+    <pre class="border rounded p-3" style="white-space: pre-wrap">{{ text }}</pre>
 {% endblock %}

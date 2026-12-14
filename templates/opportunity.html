@@ -12,15 +12,17 @@
     {% else %}
         No deadline
     {% endif %}
-    </p>
-
 
     {% set label = deadline_label(opportunity["deadline"], opportunity["deadline_time_zone"]) %}
-    {% if label %}
-        <p>{{ label }}</p>
-    {% endif %}
 
+    {% if label %}
+        · {{ label }}
+    {% endif %}
+    </p>
+
+    <p>
     <a href="/opportunity/{{ opportunity["id"] }}/source">View original pasted text</a>
+    </p>
 
 
     <p>
@@ -66,7 +68,7 @@
     </ul>
 
     <form action="/opportunity/{{ opportunity["id"] }}/todos" method="post">
-        <div class="input-group mb-3">
+        <div class="input-group mb-3 mt-3">
             <input name="add_todo" type="text" required class="form-control" placeholder="Add a missing or new to-do here" aria-label="Add a missing or new to-do here">
             <button class="btn btn-primary" type="submit">Add</button>
         </div>
