@@ -1,3 +1,11 @@
+# AI assistance: I used Claude (Anthropic) as a tutor for this module. It explained
+# the Gemini SDK, Pydantic and structured output, and reviewed my code.
+# The extraction instructions (prompt) and its rules are my own; Claude helped
+# polish their wording (typo fixes, splitting one rule in two, and clarifying that
+# the time zone goes in its own field). Prompt changes were made by me based on
+# test results against my hand-written answer keys in eval/.
+
+
 from dotenv import load_dotenv
 from google import genai
 from pydantic import BaseModel

@@ -1,3 +1,8 @@
+# AI assistance: I used Claude (Anthropic) as a tutor. It explained datetime,
+# zoneinfo and time zone handling, suggested the edge cases to cover, and
+# reviewed my code. The code is my own.
+
+
 from datetime import datetime
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 

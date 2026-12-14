@@ -1,3 +1,12 @@
+# AI assistance: I used Claude (Anthropic) as a tutor while building this project.
+# It explained concepts, syntax and error messages, reviewed code I wrote and
+# pointed out bugs, and discussed design decisions with me. The code is my own;
+# where Claude gave short syntax examples, I adapted them.
+# The register and login routes are adapted from my CS50 Finance solution, and
+# login_required from Flask's documentation, as used in CS50 Finance.
+# The get_db/close_connection pattern follows Flask's "Using SQLite 3 with Flask" docs.
+
+
 import os
 import sqlite3
 

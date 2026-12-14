@@ -1,3 +1,7 @@
+# AI assistance: I used Claude (Anthropic) as a tutor; it explained concepts and
+# reviewed my code. This script runs the extractor on a saved sample page for testing.
+
+
 from extractor import extract_opportunity
 
 
