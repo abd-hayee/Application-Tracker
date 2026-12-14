@@ -1,5 +1,5 @@
 # Application Tracker
-#### Video Demo: <URL HERE>
+#### Video Demo: https://youtu.be/GWi-C8w4gMs
 #### Description:
 
 Application Tracker is a web app that turns the text of an application page (a university programme, a job ad, a scholarship) into a checklist of everything you need to submit before the deadline. You paste the page, Google's Gemini model extracts the opportunity's name, its deadline and the items it requires, and the app tracks your progress with countdowns and progress bars.
