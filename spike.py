@@ -1,7 +1,7 @@
 from extractor import extract_opportunity
 
 
-with open("eval/oxford_collapsed.txt") as file:
+with open("eval/oxford_expanded.txt") as file:
     text = file.read()
 
 result = extract_opportunity(text)

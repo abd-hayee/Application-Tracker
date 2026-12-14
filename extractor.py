@@ -32,7 +32,7 @@ instructions = """
 6. Deadline format: give dates and times as YYYY-MM-DD HH:MM, and put the time zone's name (like Europe/London) in the time zone field, even if the page says "UK time". If the page gives a date but no time, give the date only. Don't invent a time. Leave the deadline empty when the page doesn't give one.
 7. Which deadline goes where: the main application deadline goes on the opportunity. Give a to-do its own deadline only if the page states a different one for it; otherwise leave it empty.
 8. The opportunity's own name: return it in the format 'MSc in Advanced Computer Science, University of Oxford' or 'Forward Deployed Engineer II, Google'.
-9. If the page only hints at a requirement, a careful reader's conclusion counts. For example: If the page says anywhere 'Application fee waivers' then you should conclude that application fee is a requirement too. Similarly for anything else which is indirectly mentioned.
+9. If the page only hints at a requirement, a careful reader's conclusion counts. For example: If the page says anywhere 'Application fee waivers' then you should conclude that application fee is a requirement too. Similarly for anything else which is indirectly mentioned. Another example, if the page states a required level of English (or another language), include a language test score as a to-do.
 10. Do not list the application form itself because it's the application submission itself, not a component of it.
 """
 
