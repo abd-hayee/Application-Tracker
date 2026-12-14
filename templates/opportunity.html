@@ -39,7 +39,12 @@
                         {{ todo["name"] }}
                     {% endif %}
                     {% if todo["own_deadline"] %}
-                        {{ todo["own_deadline"] }} ({{ todo["deadline_time_zone"] }})
+                        <small class="text-muted">
+                            | {{ todo["own_deadline"] }} ({{ todo["deadline_time_zone"] }})
+                        </small>
+                        <small class="text-muted">
+                            · {{ deadline_label(todo["own_deadline"], todo["deadline_time_zone"]) }}
+                        </small>
                     {% endif %}
                 </div>
                 <form action="/todo/{{ todo["id"] }}/toggle" method="post">
