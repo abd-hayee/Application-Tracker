@@ -1,0 +1,26 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    {{ opportunity["name"] }}
+{% endblock %}
+
+{% block main %}
+    <h1>{{ opportunity["name"] }}</h1>
+
+    <p class="lead">{% if opportunity["deadline"] %}
+        {{ opportunity["deadline"] }} ({{ opportunity["deadline_time_zone"] }})
+    {% else %}
+        No deadline
+    {% endif %}
+    </p>
+
+    <ul class="list-group">
+        {% for todo in todos %}
+            <li class="list-group-item">{{ todo["name"] }}
+                {% if todo["own_deadline"] %}
+                    {{ todo["own_deadline"] }} ({{ todo["deadline_time_zone"] }})
+                {% endif %}
+            </li>
+        {% endfor %}
+    </ul>
+{% endblock %}

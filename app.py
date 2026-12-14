@@ -2,7 +2,7 @@ import os
 import sqlite3
 
 from functools import wraps
-from flask import Flask, render_template, g, request, redirect, session, url_for
+from flask import Flask, render_template, g, request, redirect, session, url_for, abort
 from werkzeug.security import generate_password_hash, check_password_hash
 from extractor import extract_opportunity
 
@@ -44,7 +44,12 @@ def login_required(f):
 @app.route("/")
 @login_required
 def index():
-    return render_template("index.html")
+    db = get_db()
+
+    opportunities = db.execute("SELECT id, name, deadline, deadline_time_zone FROM opportunities WHERE user_id = ? ORDER BY deadline NULLS LAST",
+                               (session["user_id"],)).fetchall()
+
+    return render_template("index.html", opportunities=opportunities)
 
 
 @app.route("/register", methods=["GET", "POST"])
@@ -162,3 +167,20 @@ def add():
         return redirect("/")
     else:
         return render_template("add.html")
+
+
+@app.route("/opportunity/<int:opportunity_id>")
+@login_required
+def view_opportunity(opportunity_id):
+    db = get_db()
+
+    opportunity = db.execute("SELECT id, name, deadline, deadline_time_zone FROM opportunities WHERE id = ? AND user_id = ?",
+                             (opportunity_id, session["user_id"],)).fetchone()
+
+    if opportunity is None:
+        abort(404)
+        
+    todos = db.execute("SELECT id, name, own_deadline, deadline_time_zone, done FROM todos WHERE opportunity_id = ?",
+                       (opportunity_id,)).fetchall()
+
+    return render_template("opportunity.html", opportunity=opportunity, todos=todos)
