@@ -29,15 +29,11 @@ def get_db():
     return db
 
 
-
-
-
 @app.teardown_appcontext
 def close_connection(exception):
     db = getattr(g, '_database', None)
     if db is not None:
         db.close()
-
 
 
 def login_required(f):
@@ -62,6 +58,16 @@ def get_owned_todo(todo_id):
     return todo
 
 
+def get_owned_opportunity(opportunity_id):
+    db = get_db()
+
+    opportunity = db.execute("SELECT id, name, deadline, deadline_time_zone FROM opportunities WHERE id = ? AND user_id = ?",
+                             (opportunity_id, session["user_id"],)).fetchone()
+
+    if opportunity is None:
+        abort(404)
+
+    return opportunity
 
 
 @app.route("/")
@@ -197,11 +203,7 @@ def add():
 def view_opportunity(opportunity_id):
     db = get_db()
 
-    opportunity = db.execute("SELECT id, name, deadline, deadline_time_zone FROM opportunities WHERE id = ? AND user_id = ?",
-                             (opportunity_id, session["user_id"],)).fetchone()
-
-    if opportunity is None:
-        abort(404)
+    opportunity = get_owned_opportunity(opportunity_id)
 
     todos = db.execute("SELECT id, name, own_deadline, deadline_time_zone, done FROM todos WHERE opportunity_id = ?",
                        (opportunity_id,)).fetchall()
@@ -250,3 +252,21 @@ def delete_todo(todo_id):
 
     return redirect(f"/opportunity/{todo['opportunity_id']}")
 
+
+@app.route("/opportunity/<int:opportunity_id>/todos", methods=["POST"])
+@login_required
+def add_todo(opportunity_id):
+    get_owned_opportunity(opportunity_id)
+
+    name = request.form.get("add_todo")
+
+    if not name:
+        return redirect(f"/opportunity/{opportunity_id}")
+
+    db = get_db()
+
+    db.execute("INSERT INTO todos (opportunity_id, name) VALUES (?, ?)", (opportunity_id, name,))
+
+    db.commit()
+
+    return redirect(f"/opportunity/{opportunity_id}")

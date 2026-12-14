@@ -48,19 +48,26 @@
                     {% endif %}
                 </div>
                 <div class="d-flex gap-2">
-                     <form action="/todo/{{ todo["id"] }}/toggle" method="post">
-                    {% if todo["done"] %}
-                        <button type="submit" class="btn btn-sm btn-success">✓ Done</button>
-                    {% else %}
-                        <button type="submit" class="btn btn-sm btn-outline-secondary">Mark done</button>
-                    {% endif %}
-                </form>
-                <form action="/todo/{{ todo["id"] }}/delete" method="post">
-                    <button type="submit" class="btn btn-sm btn-outline-danger">✕ Delete</button>
-                </form>
+                    <form action="/todo/{{ todo["id"] }}/toggle" method="post">
+                        {% if todo["done"] %}
+                            <button type="submit" class="btn btn-sm btn-success">✓ Done</button>
+                        {% else %}
+                            <button type="submit" class="btn btn-sm btn-outline-secondary">Mark done</button>
+                        {% endif %}
+                    </form>
+                    <form action="/todo/{{ todo["id"] }}/delete" method="post">
+                        <button type="submit" class="btn btn-sm btn-outline-danger">✕ Delete</button>
+                    </form>
                 </div>
             </li>
         {% endfor %}
     </ul>
+
+    <form action="/opportunity/{{ opportunity["id"] }}/todos" method="post">
+        <div class="input-group mb-3">
+            <input name="add_todo" type="text" required class="form-control" placeholder="Add a missing or new to-do here" aria-label="Add a missing or new to-do here">
+            <button class="btn btn-primary" type="submit">Add</button>
+        </div>
+    </form>
 
 {% endblock %}
