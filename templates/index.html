@@ -1,5 +1,31 @@
 {% extends "layout.html" %}
-
 {% block main %}
-    <h1>Application Tracker</h1>
+    <h1>My applications</h1>
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">Opportunity</th>
+                <th scope="col">Deadline</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for opportunity in opportunities %}
+                <tr>
+                    <th scope="row">{{ loop.index }}</th>
+                    <td> <a href="/opportunity/{{ opportunity["id"] }}">{{ opportunity["name"] }}</a></td>
+                    <td> {% if opportunity["deadline"] %}
+                        {{ opportunity["deadline"] }} ({{ opportunity["deadline_time_zone"] }})
+                    {% else %}
+                        No deadline
+                    {% endif %}
+                    </td>
+                </tr>
+            {% else %}
+                <tr>
+                    <td colspan="3">No applications yet. <a href="/add">Add opportunities/applications here</a></td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
 {% endblock %}
