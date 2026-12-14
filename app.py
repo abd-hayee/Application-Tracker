@@ -29,11 +29,15 @@ def get_db():
     return db
 
 
+
+
+
 @app.teardown_appcontext
 def close_connection(exception):
     db = getattr(g, '_database', None)
     if db is not None:
         db.close()
+
 
 
 def login_required(f):
@@ -44,6 +48,20 @@ def login_required(f):
 
         return f(*args, **kwargs)
     return decorated_function
+
+
+def get_owned_todo(todo_id):
+    db = get_db()
+
+    todo = db.execute("SELECT todos.opportunity_id FROM todos JOIN opportunities ON todos.opportunity_id = opportunities.id WHERE todos.id = ? AND opportunities.user_id = ?",
+                      (todo_id, session["user_id"])).fetchone()
+
+    if todo is None:
+        abort(404)
+
+    return todo
+
+
 
 
 @app.route("/")
@@ -210,14 +228,25 @@ def view_opportunity(opportunity_id):
 def toggle_todo(todo_id):
     db = get_db()
 
-    todo = db.execute("SELECT todos.opportunity_id FROM todos JOIN opportunities ON todos.opportunity_id = opportunities.id WHERE todos.id = ? AND opportunities.user_id = ?",
-                      (todo_id, session["user_id"])).fetchone()
-
-    if todo is None:
-        abort(404)
+    todo = get_owned_todo(todo_id)
 
     db.execute("UPDATE todos SET done = 1 - done WHERE id = ?", (todo_id,))
 
     db.commit()
 
     return redirect(f"/opportunity/{todo['opportunity_id']}")
+
+
+@app.route("/todo/<int:todo_id>/delete", methods=["POST"])
+@login_required
+def delete_todo(todo_id):
+    db = get_db()
+
+    todo = get_owned_todo(todo_id)
+
+    db.execute("DELETE FROM todos WHERE id = ?", (todo_id,))
+
+    db.commit()
+
+    return redirect(f"/opportunity/{todo['opportunity_id']}")
+

@@ -47,13 +47,18 @@
                         </small>
                     {% endif %}
                 </div>
-                <form action="/todo/{{ todo["id"] }}/toggle" method="post">
+                <div class="d-flex gap-2">
+                     <form action="/todo/{{ todo["id"] }}/toggle" method="post">
                     {% if todo["done"] %}
                         <button type="submit" class="btn btn-sm btn-success">✓ Done</button>
                     {% else %}
                         <button type="submit" class="btn btn-sm btn-outline-secondary">Mark done</button>
                     {% endif %}
                 </form>
+                <form action="/todo/{{ todo["id"] }}/delete" method="post">
+                    <button type="submit" class="btn btn-sm btn-outline-danger">✕ Delete</button>
+                </form>
+                </div>
             </li>
         {% endfor %}
     </ul>
